@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.wb_pnpm_store/
+coverage/
+*.tsbuildinfo
