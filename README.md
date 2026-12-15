@@ -21,3 +21,5 @@ pnpm install failed (exit=1): Error: ERR_PNPM_OTHER_PM_EXPECTED
 ## Expected (after fix)
 
 All TypeScript tools (`tsc`, `vitest-coverage`, `nyc-mocha`, `fast-check`, `supercov`, `ts-condition-probe`, `ts-path-coverage`, `knip`, `stryker-ts`) should get past the install step without `ERR_PNPM_OTHER_PM_EXPECTED`.
+
+#dummy
